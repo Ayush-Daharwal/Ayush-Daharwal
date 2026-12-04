@@ -1,5 +1,5 @@
 # 💫 About Me:
- Hi, I'm Ayush👋<br><br> Aspiring Software Engineer | Agentic AI · MERN · QA<br>🎓 B.Tech in Computer Science and Engineering, Class of 2027 🤝 Let's connect<br>Open to full time roles and 2027 graduate roles.
+ Hi, I'm Ayush👋<br><br> Aspiring Software Engineer | Agentic AI · MERN · ML<br>🎓 B.Tech in Computer Science and Engineering, Class of 2027 🤝 Let's connect<br>Open to full time roles and 2027 graduate roles.
 
 
 ## 🌐 Socials:
